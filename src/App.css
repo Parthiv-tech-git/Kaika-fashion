@@ -3,13 +3,11 @@
   padding: 0%;
  height: 100vh;
  width: 100vw;
-color: whitesmoke;
   background-image: url('../public/ba.jpg');
  background-position: center;
  background-repeat: no-repeat;
  background-size: cover;
 
- opacity: 0.9; 
  
 }
 .head{
